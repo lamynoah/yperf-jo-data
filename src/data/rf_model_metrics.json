@@ -1,0 +1,23 @@
+{
+  "mae": 1.322701265733504,
+  "rmse": 2.5176097447884693,
+  "r2": 0.9658696893182251,
+  "features": [
+    "medals_lag1",
+    "medals_lag2",
+    "medals_lag3",
+    "athletes_lag1",
+    "trend",
+    "is_host"
+  ],
+  "feature_importances": {
+    "medals_lag1": 0.804261346236967,
+    "medals_lag2": 0.060861707217871396,
+    "medals_lag3": 0.04448761247087977,
+    "athletes_lag1": 0.03828616892532316,
+    "trend": 0.016866946426966328,
+    "is_host": 0.03523621872199243
+  },
+  "holdout_year": 2024,
+  "predicted_year": 2028
+}
